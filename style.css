@@ -1,0 +1,52 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 40px;
+}
+
+h1 {
+  margin-bottom: 30px;
+}
+
+section {
+  margin: 40px auto;
+  padding: 20px;
+  width: 300px;
+  border: 2px solid #333;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+#timer1,
+#timer2 {
+  font-size: 2em;
+  margin: 15px 0;
+}
+
+.blink {
+  animation: blink 0.5s infinite alternate;
+}
+
+@keyframes blink {
+  from {
+    color: red;
+  }
+  to {
+    color: black;
+  }
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 1em;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #007bff;
+  color: white;
+}
+
+button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
